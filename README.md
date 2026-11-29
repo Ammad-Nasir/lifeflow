@@ -1,4 +1,4 @@
-# LifeFlow 🌊
+# LifeFlow 
 
 > A beautifully designed, **100% offline** personal life tracker — track your habits, manage your finances, and stay on top of debts, all from one app.
 
@@ -6,19 +6,19 @@ Built with **React Native + Expo SDK 51**, fully written in **TypeScript**, with
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🎯 Habits
+###  Habits
 - Add up to 10 daily habits with custom emoji
 - One-tap toggle with SVG circular ring animation
 - Swipe left to delete, tap to edit
-- Daily streak counter with 🔥 badge
+- Daily streak counter with  badge
 - Live clock + day picker to log past/future days
 - SVG progress graph showing last 7 days
 - Motivational message based on completion rate
 - Auto-refresh on screen focus
 
-### 💳 Finance (3 Tabs)
+###  Finance (3 Tabs)
 **📊 Stats Dashboard**
 - Monthly balance hero card (income vs expenses)
 - Donut/pie chart for expense category breakdown
@@ -32,7 +32,7 @@ Built with **React Native + Expo SDK 51**, fully written in **TypeScript**, with
 - Color-coded accent bar per card (green = income, red = expense)
 - Type badge on each transaction
 
-**🤝 Debt Tracker** *(new)*
+** Debt Tracker** *(new)*
 - Track money you **lent** to others or **borrowed** from someone
 - Live balance summary: "Others Owe You" · "You Owe Others" · "Net Balance"
 - Swipe left → **Settle** a debt (archives it)
