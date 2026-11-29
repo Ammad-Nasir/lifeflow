@@ -1,0 +1,38 @@
+export const COLORS = {
+  dark: {
+    primary: '#7C5CBF',
+    accent: '#1DAB87',
+    background: '#0F0F14',
+    card: '#1A1A24',
+    surface: '#22223A',
+    text: '#FFFFFF',
+    textSecondary: '#8A8AA0',
+    textMuted: '#5A5A70',
+    border: '#2A2A3A',
+    income: '#2ECC71',
+    expense: '#E74C3C',
+    shadow: 'rgba(0,0,0,0.4)',
+    overlay: 'rgba(0,0,0,0.75)',
+    tabBar: '#1A1A24',
+    inputBg: '#22223A',
+  },
+  light: {
+    primary: '#7C5CBF',
+    accent: '#1DAB87',
+    background: '#F5F5FA',
+    card: '#FFFFFF',
+    surface: '#EDEDF5',
+    text: '#1A1A2E',
+    textSecondary: '#5A5A78',
+    textMuted: '#9090A8',
+    border: '#E0E0EA',
+    income: '#27AE60',
+    expense: '#E74C3C',
+    shadow: 'rgba(0,0,0,0.08)',
+    overlay: 'rgba(0,0,0,0.5)',
+    tabBar: '#FFFFFF',
+    inputBg: '#EDEDF5',
+  },
+};
+
+export type ThemeColors = typeof COLORS.dark;
